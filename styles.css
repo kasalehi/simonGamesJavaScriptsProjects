@@ -1,0 +1,38 @@
+body{
+    background-color: antiquewhite
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+}
+
+.h2 {
+    font-size: large;
+}
+
+button{
+    width: 200px;
+    height: 200px;
+    border-radius: 20%;
+    margin: 20px 20px;
+}
+
+#red{
+    background-color: red;
+
+}
+#yellow{
+    background-color: rgb(230, 195, 2);
+
+}
+#blue{
+    background-color: rgb(27, 5, 221);
+
+}
+#green{
+    background-color: rgb(8, 243, 28);
+
+}
